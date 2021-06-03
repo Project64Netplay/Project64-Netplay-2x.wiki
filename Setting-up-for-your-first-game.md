@@ -11,7 +11,11 @@ Go to Options > Configure Controller Plugin and select the N-Rage Plugin. Config
 
 ## Netplaying
 
-Before starting any game go into your Netplay Tab on the emulator and click Replace Saves. Everyone needs the same save file in order to save your guests from a [Desynch](https://www.ssbwiki.com/Online_desynchronization). A Desynch is where your guests are at different frames in the games which cause the connection to break. 
+Before starting any game make sure everyone in your party has the same enhancements toggled. Everyone needs the same enhancements and saves in order to save your guests from a [Desynch](https://www.ssbwiki.com/Online_desynchronization). A Desynch is where your guests are at different frames in the games which cause the connection to break. 
+
+Enhancements can be toggled in System -> Enhancements or by Right Clicking a game and then Enhancements
+
+Everyone needs the same save file this emulator will replace your existing save file with the hosts. This is great for completed saves for games like Mario Party and Mario Kart and Smash Bros but sucks for games like Super Mario 64, but really you should not be playing that on this emulator.
 
 After this is done you can start a game. To do this open your ROM file. A window will now of popped up. Do not be worried this is not scary and it is very easy and straight forward. Follow the next part of the guide depending on if you are a host or a guest.
 
